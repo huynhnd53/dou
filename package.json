@@ -1,0 +1,15 @@
+{
+  "name": "dou",
+  "version": "0.1.0",
+  "description": "Claude/Codex live session CLI and orchestration helpers.",
+  "type": "module",
+  "bin": {
+    "dou-cl": "./bin/dou-cl.js",
+    "dou-co": "./bin/dou-co.js",
+    "dou": "./bin/dou.js",
+    "dou-dashboard": "./bin/dou-dashboard.js"
+  },
+  "scripts": {
+    "check": "node --check bin/dou-cl.js && node --check bin/dou-co.js && node --check bin/dou.js && node --check bin/dou-dashboard.js && node --check src/live-session.js"
+  }
+}

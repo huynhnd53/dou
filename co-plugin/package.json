@@ -1,0 +1,11 @@
+{
+  "name": "co-codex-live-router",
+  "version": "1.0.0",
+  "description": "Experimental /co command for live Codex CLI sessions per project.",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

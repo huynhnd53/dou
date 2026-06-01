@@ -1,0 +1,16 @@
+{
+  "folders": {
+    "suaxe-v2": {
+      "path": "/home/ubuntu/suaxe/V2"
+    }
+  },
+  "commands": {
+    "sa": "sa",
+    "cdx": "cdx"
+  },
+  "dashboard": {
+    "host": "127.0.0.1",
+    "port": 8787,
+    "publicBaseUrl": "https://agent.huynhnd.id.vn"
+  }
+}

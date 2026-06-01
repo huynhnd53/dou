@@ -1,0 +1,10 @@
+{
+  "id": "co-codex-live-router",
+  "name": "CO Codex Live Router",
+  "description": "Experimental /co command for live Codex CLI sessions per project.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}

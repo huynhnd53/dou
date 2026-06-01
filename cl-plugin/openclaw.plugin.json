@@ -1,0 +1,10 @@
+{
+  "id": "cl-claude-live-router",
+  "name": "CL Claude Live Router",
+  "description": "Experimental /cl command for live Claude CLI sessions per project.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
